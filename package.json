@@ -67,7 +67,7 @@
     "release:major": "npm version major && git push && git push --tags"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.7.2",
+    "@inquirer/prompts": "^10.0.2",
     "ioredis": "^6.0.0"
   },
   "devDependencies": {
